@@ -553,6 +553,7 @@ body.lb-open{overflow:hidden}
           </div>
           <div class="price" id="resPrice"><small>CHF</small><span>90</span></div>
         </div>
+        <a class="btn btn-gold set-go" id="setGo" href="#besuch">Dieses Set anfragen</a>
       </div>
     </div>
   </div>
@@ -768,6 +769,7 @@ body.lb-open{overflow:hidden}
           <p class="etched"><a href="tel:+41710000000">071 000 00 00</a></p>
           <div class="days" id="days" role="tablist" aria-label="Wochentag wählen"></div>
           <div class="day-info" id="dayInfo"></div>
+          <div class="ihrset" id="ihrSet" hidden><img alt="" aria-hidden="true" width="60" height="75"><div><span>Ihr Set</span><b></b><em></em></div><a href="#atelier">Ändern</a></div>
           <div class="visit-cta">
             <a class="btn btn-gold" href="tel:+41710000000">Termin buchen</a>
           </div>
@@ -2481,10 +2483,10 @@ const FR={natur:'11',
  'xl|mandel|farbe|rosa|none||||T3':'k_xl-mandel-rosa_T3.webp',
  'xl|mandel|farbe|rosa|none||||T4':'k_xl-mandel-rosa_T4.webp',
  'xl|mandel|farbe|rosa|none||||T5':'k_xl-mandel-rosa_T5.webp',
- 'kurz|eckig|milky|-|none||||T2':'k_kurz-eckig-milky_T2.webp',
- 'kurz|eckig|milky|-|none||||T3':'k_kurz-eckig-milky_T3.webp',
- 'kurz|eckig|milky|-|none||||T4':'k_kurz-eckig-milky_T4.webp',
- 'kurz|eckig|milky|-|none||||T5':'k_kurz-eckig-milky_T5.webp',
+ 'kurz|eckig|milky|-|none||||T2':'k_kurz-eckig-milky_v2_T2.webp',
+ 'kurz|eckig|milky|-|none||||T3':'k_kurz-eckig-milky_v2_T3.webp',
+ 'kurz|eckig|milky|-|none||||T4':'k_kurz-eckig-milky_v2_T4.webp',
+ 'kurz|eckig|milky|-|none||||T5':'k_kurz-eckig-milky_v2_T5.webp',
  'kurz|eckig|farbe|schwarz|none||||T2':'k_kurz-eckig-schwarz_T2.webp',
  'kurz|eckig|farbe|schwarz|none||||T3':'k_kurz-eckig-schwarz_T3.webp',
  'kurz|eckig|farbe|schwarz|none||||T4':'k_kurz-eckig-schwarz_T4.webp',
@@ -2497,18 +2499,18 @@ const FR={natur:'11',
  'kurz|eckig|farbe|mauve|none||||T3':'k_kurz-eckig-mauve_T3.webp',
  'kurz|eckig|farbe|mauve|none||||T4':'k_kurz-eckig-mauve_T4.webp',
  'kurz|eckig|farbe|mauve|none||||T5':'k_kurz-eckig-mauve_T5.webp',
- 'kurz|eckig|farbe|bordeaux|none||||T2':'k_kurz-eckig-bordeaux_T2.webp',
- 'kurz|eckig|farbe|bordeaux|none||||T3':'k_kurz-eckig-bordeaux_T3.webp',
- 'kurz|eckig|farbe|bordeaux|none||||T4':'k_kurz-eckig-bordeaux_T4.webp',
- 'kurz|eckig|farbe|bordeaux|none||||T5':'k_kurz-eckig-bordeaux_T5.webp',
- 'kurz|eckig|farbe|rot|none||||T2':'k_kurz-eckig-rot_T2.webp',
- 'kurz|eckig|farbe|rot|none||||T3':'k_kurz-eckig-rot_T3.webp',
- 'kurz|eckig|farbe|rot|none||||T4':'k_kurz-eckig-rot_T4.webp',
- 'kurz|eckig|farbe|rot|none||||T5':'k_kurz-eckig-rot_T5.webp',
- 'kurz|eckig|farbe|rosa|none||||T2':'k_kurz-eckig-rosa_T2.webp',
- 'kurz|eckig|farbe|rosa|none||||T3':'k_kurz-eckig-rosa_T3.webp',
- 'kurz|eckig|farbe|rosa|none||||T4':'k_kurz-eckig-rosa_T4.webp',
- 'kurz|eckig|farbe|rosa|none||||T5':'k_kurz-eckig-rosa_T5.webp',
+ 'kurz|eckig|farbe|bordeaux|none||||T2':'k_kurz-eckig-bordeaux_v2_T2.webp',
+ 'kurz|eckig|farbe|bordeaux|none||||T3':'k_kurz-eckig-bordeaux_v2_T3.webp',
+ 'kurz|eckig|farbe|bordeaux|none||||T4':'k_kurz-eckig-bordeaux_v2_T4.webp',
+ 'kurz|eckig|farbe|bordeaux|none||||T5':'k_kurz-eckig-bordeaux_v2_T5.webp',
+ 'kurz|eckig|farbe|rot|none||||T2':'k_kurz-eckig-rot_v2_T2.webp',
+ 'kurz|eckig|farbe|rot|none||||T3':'k_kurz-eckig-rot_v2_T3.webp',
+ 'kurz|eckig|farbe|rot|none||||T4':'k_kurz-eckig-rot_v2_T4.webp',
+ 'kurz|eckig|farbe|rot|none||||T5':'k_kurz-eckig-rot_v2_T5.webp',
+ 'kurz|eckig|farbe|rosa|none||||T2':'k_kurz-eckig-rosa_v2_T2.webp',
+ 'kurz|eckig|farbe|rosa|none||||T3':'k_kurz-eckig-rosa_v2_T3.webp',
+ 'kurz|eckig|farbe|rosa|none||||T4':'k_kurz-eckig-rosa_v2_T4.webp',
+ 'kurz|eckig|farbe|rosa|none||||T5':'k_kurz-eckig-rosa_v2_T5.webp',
  'medium|eckig|farbe|bordeaux|none||||T2':'k_medium-eckig-bordeaux_T2.webp',
  'medium|eckig|farbe|bordeaux|none||||T3':'k_medium-eckig-bordeaux_T3.webp',
  'medium|eckig|farbe|bordeaux|none||||T4':'k_medium-eckig-bordeaux_T4.webp',
@@ -2668,13 +2670,13 @@ const FR={natur:'11',
  'kurz|mandel|farbe|bordeaux|none':'c_kurz-mandel-bordeaux.webp',
  'kurz|mandel|farbe|rot|none':'c_kurz-mandel-rot.webp',
  'kurz|mandel|farbe|rosa|none':'c_kurz-mandel-rosa.webp',
- 'kurz|eckig|milky|-|none':'c_kurz-eckig-milky.webp',
+ 'kurz|eckig|milky|-|none':'c_kurz-eckig-milky_v2.webp',
  'kurz|eckig|farbe|schwarz|none':'c_kurz-eckig-schwarz.webp',
  'kurz|eckig|farbe|flieder|none':'c_kurz-eckig-flieder.webp',
  'kurz|eckig|farbe|mauve|none':'c_kurz-eckig-mauve.webp',
- 'kurz|eckig|farbe|bordeaux|none':'c_kurz-eckig-bordeaux.webp',
- 'kurz|eckig|farbe|rot|none':'c_kurz-eckig-rot.webp',
- 'kurz|eckig|farbe|rosa|none':'c_kurz-eckig-rosa.webp',
+ 'kurz|eckig|farbe|bordeaux|none':'c_kurz-eckig-bordeaux_v2.webp',
+ 'kurz|eckig|farbe|rot|none':'c_kurz-eckig-rot_v2.webp',
+ 'kurz|eckig|farbe|rosa|none':'c_kurz-eckig-rosa_v2.webp',
  'kurz|mandel|farbe|nude|none':'01','medium|mandel|farbe|nude|none':'02','lang|mandel|farbe|nude|none':'03','xl|mandel|farbe|nude|none':'04','medium|eckig|farbe|nude|none':'05','kurz|eckig|farbe|nude|none':'22','lang|eckig|farbe|nude|none':'23','xl|eckig|farbe|nude|none':'24',
  'medium|mandel|milky|-|none':'06','medium|mandel|french|-|none|nude|weiss':'07','medium|mandel|ombre|-|none':'08',
  'medium|mandel|farbe|mauve|cat':'09','medium|mandel|farbe|nude|chrome':'10','medium|mandel|farbe|nude|glitzer':'18',
@@ -2795,26 +2797,38 @@ function update(user){
   const capParts=nat()?(NATD&&natDes()?['Kurz natur',desC,fxC].filter(Boolean):['Kurz natur','Overlay']):[st.len&&LEN[st.len],desC,st.form&&(st.form==='eckig'?'Eckig':'Mandel'),fxC].filter(Boolean);
   $('#stageKind').textContent=capParts.length?'Ihr Set':'Vorschau';
   $('#stageCap').textContent=capParts.length?capParts.join(' · '):(matchMedia('(max-width:900px)').matches?'Wählen Sie unten Ihr Set':'Wählen Sie rechts Ihr Set');
-  showPhoto();
+  showPhoto();setzSet();
 }
 /* Bildwechsel: neues Foto blendet über dem alten ein, das alte bleibt stehen – kein Aufhellen, kein Abdunkeln */
 const SRC=n=>n.includes('.')?'img/'+n:'img/set_'+n+'.webp';
-let pBase=$('#phA'),pTop=$('#phB'),curSrc=pBase.getAttribute('src'),tok=0,fadeT=0;
+let pBase=$('#phA'),pTop=$('#phB'),curSrc=pBase.getAttribute('src'),tok=0,fadeT=0,offen=null,neuT=0,warteT=0,gebucht=false;
 [pBase,pTop].forEach(i=>{i.style.transition='none';i.style.transform='none'});
 pBase.style.opacity=1;pBase.style.zIndex=1;pTop.style.opacity=0;pTop.style.zIndex=2;
 function settle(){clearTimeout(fadeT);pTop.style.transition='none';pTop.style.opacity=1;pBase.style.opacity=0;[pBase,pTop]=[pTop,pBase];pBase.style.zIndex=1;pTop.style.zIndex=2;pTop.style.opacity=0}
 function showPhoto(){
   const f=frame();if(!f)return;curF=f;const src=SRC(f.n);if(src===curSrc)return;curSrc=src;const my=++tok;
   if(fadeT){settle();fadeT=0}
-  const img=new Image();img.src=src;(img.decode?img.decode():Promise.resolve()).catch(()=>{}).then(()=>{
+  /* das bisherige Foto bleibt stehen, bis das neue wirklich da ist; bei Netzfehler neuer Versuch */
+  const kind=$('#stageKind').textContent;clearTimeout(warteT);warteT=setTimeout(()=>{if(my===tok)$('#stageKind').textContent='Foto lädt'},900);
+  const lade=k=>{offen=null;const u=k?src+'?r='+k:src,img=new Image();img.onerror=()=>{if(my!==tok)return;offen=()=>lade(k+1);clearTimeout(neuT);if(k<3)neuT=setTimeout(()=>{if(my===tok&&offen)offen()},[1500,4000,10000][k])};
+  img.onload=()=>(img.decode?img.decode():Promise.resolve()).catch(()=>{}).then(()=>{
     if(my!==tok)return;
-    pTop.src=src;pTop.alt='Ihr Set: '+$('#stageCap').textContent;pTop.removeAttribute('aria-hidden');pBase.setAttribute('aria-hidden','true');
+    clearTimeout(warteT);$('#stageKind').textContent=kind;$('#miniImg').src=u;setzSet();
+    pTop.src=u;pTop.alt='Ihr Set: '+$('#stageCap').textContent;pTop.removeAttribute('aria-hidden');pBase.setAttribute('aria-hidden','true');
     pTop.style.transition='none';pTop.style.opacity=0;void pTop.offsetWidth;
     pTop.style.transition='opacity .28s ease-out';pTop.style.opacity=1;
     fadeT=setTimeout(()=>{fadeT=0;pBase.style.opacity=0;[pBase,pTop]=[pTop,pBase];pBase.style.zIndex=1;pTop.style.zIndex=2;pTop.style.transition='none';pTop.style.opacity=0},300);
-  });
-  const mi=$('#miniImg');mi.src=src;
+  });img.src=u};
+  clearTimeout(neuT);lade(0);
 }
+addEventListener('online',()=>{if(offen)offen()});
+/* gewähltes Set geht mit zur Terminanfrage */
+function setzSet(){const go=$('#setGo');go.setAttribute('aria-disabled',st.len?'false':'true');if(st.len)go.removeAttribute('tabindex');else go.tabIndex=-1;
+  const b=$('#ihrSet');if(!gebucht)return;b.hidden=!st.len;if(!st.len)return;
+  b.querySelector('img').src=$('#miniImg').src;const n=$('#resName').textContent.replace('Neues Set · ',''),z=n.match(/ · (\d+) Min\.$/);
+  b.querySelector('b').textContent=z?n.slice(0,z.index):n;b.querySelector('em').textContent=$('#resPrice').textContent.replace('CHF','CHF ')+(z?' · '+z[1]+' Min.':'')}
+$('#setGo').addEventListener('click',e=>{if(!st.len){e.preventDefault();return}gebucht=true;setzSet();
+  if(matchMedia('(max-width:900px)').matches){e.preventDefault();$('#ihrSet').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}});
 /* Mini-Vorschau auf dem Telefon, wenn das grosse Bild aus dem Blick ist */
 let stageVis=true,setVis=false;
 const upMini=()=>$('#mini').classList.toggle('show',setVis&&!stageVis);
@@ -2922,5 +2936,17 @@ if(matchMedia('(hover:hover)').matches){
 }
 })();
 </script>
+<style id="set-anfrage-22-12">
+.set-go{margin-top:12px;width:100%;justify-content:center}
+.set-go[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.ihrset{display:flex;align-items:center;gap:14px;margin-top:18px;padding:10px 16px 10px 10px;border-radius:18px;background:rgba(255,255,255,.7);border:1px solid var(--line);scroll-margin-top:110px}
+.ihrset[hidden]{display:none}
+.ihrset img{width:60px;height:75px;object-fit:cover;border-radius:12px;flex:none}
+.ihrset div{flex:1;min-width:0}
+.ihrset span{display:block;font-size:13px;color:var(--ink-2)}
+.ihrset b{display:block;font-weight:600;font-size:15px;line-height:1.35;color:var(--ink)}
+.ihrset em{display:block;font-style:normal;font-size:14px;color:var(--gold);margin-top:2px}
+.ihrset a{flex:none;padding:12px 0;font-size:14px;color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+</style>
 <style id="jr-back-css">#jr-back{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:2147483000;display:inline-flex;align-items:center;gap:7px;padding:9px 15px 9px 12px;border-radius:999px;background:rgba(22,22,24,.86);color:#fff!important;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;letter-spacing:.01em;text-decoration:none!important;box-shadow:0 6px 18px -6px rgba(0,0,0,.45),0 0 0 1px rgba(255,255,255,.14) inset;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background-color .2s ease,transform .2s ease}#jr-back:hover,#jr-back:focus-visible{background:#000;transform:translateY(-1px)}#jr-back:focus-visible{outline:2px solid #fff;outline-offset:2px}#jr-back span[aria-hidden]{font-size:16px;line-height:1}@media (max-width:600px){#jr-back{left:12px;bottom:calc(16px + env(safe-area-inset-bottom,0px));padding:8px 13px 8px 10px;font-size:13px}}@media print{#jr-back{display:none}}</style><a id="jr-back" href="https://webstudio-mirku.ch/#muster" lang="de"><span aria-hidden="true">←</span><b style="font-weight:600" data-jrb>Zurück zu Julia &amp; Robin Mirku</b></a><script>(function(){var b=document.querySelector("#jr-back [data-jrb]");if(!b)return;var T={de:"Zurück zu Julia & Robin Mirku",en:"Back to Julia & Robin Mirku",fr:"Retour à Julia & Robin Mirku"};function s(){var l=(document.documentElement.lang||"de").slice(0,2).toLowerCase();b.textContent=T[l]||T.de;var a=b.parentNode;a.lang=T[l]?l:"de";a.href="https://webstudio-mirku.ch/"+(l==="en"||l==="fr"?"?lang="+l:"")+"#muster";}s();new MutationObserver(s).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});})();</script></body>
 </html>
