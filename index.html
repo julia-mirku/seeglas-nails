@@ -513,7 +513,7 @@ body.lb-open{overflow:hidden}
   <div class="wrap">
     <div class="sec-head reveal">
       <h2>Ihr Set, <em>bevor Sie kommen</em></h2>
-      <p class="lead">Das Beispielbild zeigt Ihre Wahl an einer echten Hand. Abgerechnet wird nach unserer Preisliste.</p>
+      <p class="lead">Das Beispielbild zeigt Ihre Wahl. Abgerechnet wird nach unserer Preisliste.</p>
     </div>
     <div class="set-grid" id="setgrid">
       <div class="stage reveal" id="stage">
@@ -642,8 +642,8 @@ body.lb-open{overflow:hidden}
 <section class="sec pearl" id="galerie">
   <div class="wrap">
     <div class="sec-head reveal">
-      <h2>Frisch aus <em>dem Studio</em></h2>
-      <p class="lead">Eine Auswahl aus den letzten Wochen.</p>
+      <h2>Ideen für <em>Ihr Set</em></h2>
+      <p class="lead">Eine Auswahl an Farben und Designs</p>
     </div>
     <div class="carousel reveal" id="galCar">
     <div class="gal track" id="gal">
@@ -2789,7 +2789,7 @@ function update(user){
   if(bN){const [pr,min]=add(bN[0],bN[1]);
     $('#resName').textContent='Neues Set · '+parts.join(' · ')+(studio?'':' · '+min+' Min.');
     pe.style.visibility='visible';$('#resPrice small').textContent=ab?'ab CHF':'CHF';const txt=fmtP(pr);if(el.textContent!==txt){el.textContent=txt;el.classList.remove('pop');void el.offsetWidth;el.classList.add('pop')}
-    $('#resEx').textContent=[bA&&'Auffüllen: '+(ab?'ab ':'')+'CHF '+fmtP(add(bA[0],bA[1])[0]),studio?'Preis im Studio':(ab&&'genauer Preis mit Design')].filter(Boolean).join(' · ');
+    $('#resEx').textContent=[bA&&'Nachfüllen: '+(ab?'ab ':'')+'CHF '+fmtP(add(bA[0],bA[1])[0]),studio?'Preis im Studio':(ab&&'genauer Preis mit Design')].filter(Boolean).join(' · ');
   }else{
     pe.style.visibility='hidden';
     $('#resName').textContent=parts.length?parts.join(' · '):'Wählen Sie die Länge – der Preis erscheint sofort.';
