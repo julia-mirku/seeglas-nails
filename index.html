@@ -2908,6 +2908,10 @@ const closeLb=()=>{lb.classList.remove('open');document.body.classList.remove('l
 $('#lbClose').addEventListener('click',closeLb);lb.addEventListener('click',e=>{if(e.target===lb)closeLb()});addEventListener('keydown',e=>{if(e.key==='Escape')closeLb()});
 
 /* ---------- Öffnungszeiten ---------- */
+/* 25., 26.12., 1. und 2.1.: Zeiten auf Anfrage; 24. und 31.12. gewohnte Zeiten */
+var JRZ=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zurich'}));
+function JRA(k){var x=new Date(JRZ.getFullYear(),JRZ.getMonth(),JRZ.getDate()+k);return ['12.25','12.26','1.1','1.2'].indexOf((x.getMonth()+1)+'.'+x.getDate())>=0}
+function JRD(d){return JRA((d-JRZ.getDay()+7)%7)}
 const DAYS=[['Mo','Montag','09:00','18:00'],['Di','Dienstag','09:00','18:00'],['Mi','Mittwoch','09:00','18:00'],['Do','Donnerstag','10:00','20:00'],['Fr','Freitag','09:00','18:00'],['Sa','Samstag','09:00','15:00'],['So','Sonntag',null,null]];
 const dayBox=$('#days');
 const nowCH=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Zurich'}));
@@ -2915,6 +2919,7 @@ const today=(nowCH.getDay()+6)%7;
 function showDay(i){
   $$('#days button').forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-selected',k===i)});
   const d=DAYS[i];
+  if(d[2]&&JRD((i+1)%7)){$('#dayInfo').innerHTML=d[1]+'<small>'+(i===today?'Heute · ':'')+'Zeiten auf Anfrage</small>';return}
   let note=i===today?'Heute':'';
   if(i===today&&d[2]){const m=nowCH.getHours()*60+nowCH.getMinutes(),[oh,om]=d[2].split(':'),[ch,cm]=d[3].split(':');note+=(m>=oh*60+ +om&&m<ch*60+ +cm)?' · jetzt geöffnet':' · jetzt geschlossen'}
   $('#dayInfo').innerHTML=d[2]?`${d[1]} ${+d[2].split(':')[0]}–${+d[3].split(':')[0]} Uhr<small>${note||'&nbsp;'}</small>`:`${d[1]} geschlossen<small>${note||'&nbsp;'}</small>`;
